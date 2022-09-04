@@ -28,14 +28,6 @@ Permissions for the plugin commands.
 
 ## Item
 <details><summary>Expand</summary>
-A set of commands to create and edit item stacks.
-
-**List of flags:**
-* `name` - Sets the name for the item.
-* `lore` - Sets the lore for the item. Use `|` to break the line.
-* `enchants` - Sets the enchantments for the item. Syntax: `enchant:level,enchant2:level,etc`, Example: `sharpness:1,knockback:2`
-
-**List of sub-commands:**
 
 * `sunlight.cmd.item` - Access to the main `/item` command (without sub-commands).
 * `sunlight.cmd.item.amount` - Access to the main `/item amount` command.
