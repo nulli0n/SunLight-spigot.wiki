@@ -16,7 +16,7 @@ Permissions for each command you can find on **Permissions** page.
 
 ## Ender Chest
 <details><summary>Expand</summary>
-A set of commands to manage player's ender chests with **offline players** support.  
+A set of commands to manage player's ender chests with <b>offline players</b> support.  
 
 **List of sub-commands:**
 * `/enderchest [help]` - Display all enderchest sub-commands.
@@ -28,7 +28,7 @@ A set of commands to manage player's ender chests with **offline players** suppo
 
 ## Inventory
 <details><summary>Expand</summary>
-A set of commands to manage player's inventories with **offline players** support.  
+A set of commands to manage player's inventories with <b>offline players</b> support.  
 
 **List of sub-commands:**
 * `/inventory [help]` - Display all inventory sub-commands.
