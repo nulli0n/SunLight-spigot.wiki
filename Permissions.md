@@ -41,3 +41,22 @@ Permissions for the plugin commands.
 * `sunlight.cmd.item.spawn` - Access to the main `/item spawn` command.
 * `sunlight.cmd.item.take` - Access to the main `/item take` command.
 </details>
+
+## Teleport
+<details><summary>Expand</summary>
+
+* `sunlight.cmd.teleport` - Access to the main `/teleport` command (without sub-commands).
+* `sunlight.cmd.teleport.accept` - Access to the `/teleport accept` sub-command.
+* `sunlight.cmd.teleport.decline` - Access to the `/teleport decline` sub-command.
+* `sunlight.cmd.teleport.invite` - Access to the `/teleport invite` sub-command.
+* `sunlight.cmd.teleport.request` - Access to the `/teleport request` sub-command.
+* `sunlight.cmd.teleport.location` - Access to the `/teleport location` sub-command.
+* `sunlight.cmd.teleport.location.others` - Access to the `/teleport location` sub-command on other players.
+* `sunlight.cmd.teleport.settings` - Access to the `/teleport settings` sub-command.
+* `sunlight.cmd.teleport.settings.others` - Access to the `/teleport settings` sub-command of other players.
+* `sunlight.cmd.teleport.summon` - Access to the `/teleport summon` sub-command.
+* `sunlight.cmd.teleport.to` - Access to the `/teleport to` sub-command.
+* `sunlight.cmd.teleport.to.others` - Access to the `/teleport to` sub-command on other players.
+* `sunlight.cmd.teleport.top` - Access to the `/teleport top` sub-command.
+* `sunlight.cmd.teleport.top.others` - Access to the `/teleport top` sub-command on other players.
+</details>
