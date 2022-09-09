@@ -68,3 +68,20 @@ A set of commands to create and edit item stacks.
 * `/item spawn <material> <amount> [world] [x] [y] [z] (flags)` - Spawns an item with the specified material and amount at the specified location (or on the block you're looking at, if no location is specified). Allowed flags: `name`, `lore`, `enchants`.
 * `/item take <player> <material> [amount] (flags)` - Takes the item with the specified material and amount from the specified player's inventory. Allowed flags: `name`, `lore`, `enchants`.
 </details>
+
+## Teleport
+<details><summary>Expand</summary>
+A set of various teleport commands.
+
+**List of sub-commands:**
+* `/teleport [help]` - Display all teleport sub-commands.
+* `/teleport accept [player]` - Accept teleport request from a specified player or the latest one if none specified.
+* `/teleport decline <player>` - Decline teleport request from a specified player.
+* `/teleport invite <player>` - Send a teleport invite to a specified player to teleport to you.
+* `/teleport request <player>` - Send a teleport request to a specified player to teleport to him.
+* `/teleport location <x> <y> <z> [player]` - Teleport (a player) to the specified location in the world.
+* `/teleport settings [player]` - Open Teleport Settings menu (of a specified player).
+* `/teleport summon <player>` - Teleport a specified player to you.
+* `/teleport to <who> [target]` - Teleport to a specified player, or teleport one player to another.
+* `/teleport top [player]` - Teleport (a specified player) to the highest block at the current location.
+</details>
