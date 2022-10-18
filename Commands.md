@@ -8,6 +8,76 @@ The flag syntax is as following: `~flagName{flagValue}`. Where `flagName` is the
 
 Command Example: `/item get diamond 1 ~name{&b&lDiamond!} ~lore{&aA custom diamond|&awith lore and enchants.} ~enchants{fortune:1,unbreaking:5}`
 
+# OLD List of commands
+This is outdated and not accurate commands list, it will be moved to the section below with the plugin updates.
+
+Command | Aliases | Description | Player only | Permission(s)
+-- | -- | -- | -- | --
+/sunlight reload | - | Reload the plugin. | Yes | sunlight.admin
+/air (player) [amount] | - | Change player's air level. | No | sunlight.cmd.airsunlight.cmd.air.others
+/anvil | - | Open portable anvil. | Yes | sunlight.cmd.anvil
+/armor | - | Manage player equipment. | Yes | sunlight.cmd.armor
+/back (player) | - | Teleport to previous location. | No | sunlight.cmd.backsunlight.cmd.back.others
+/broadcast [message] | /bc | Broadcast a message. | No | sunlight.cmd.broadcast
+/burn [player] [duration] | /ignite | Ignite player for X seconds. | No | sunlight.cmd.ignite
+/clearchat | - | Clear chat. | No | sunlight.cmd.clearchat
+/clearinventory (player) | /ci, /clear | Clear inventory. | No | sunlight.cmd.clearinventorysunlight.cmd.clearinventory
+/condense | - | Condense items into blocks. | Yes | sunlight.cmd.condense
+/deathback (player) | /dback | Teleport to last death location. | No | sunlight.cmd.deathbacksunlight.cmd.deathback.others
+/disposal | - | Open portable disposal. | Yes | sunlight.cmd.disposal
+/enchant [enchantment] [level] | /ench | Enchant item in hand. | Yes | sunlight.cmd.enchant
+/enchanttable | - | Open portable enchanting table. | Yes | sunlight.cmd.enchanttable
+/enderchest (player) | /ec | Open portable enderchest. | Yes | sunlight.cmd.enderchest
+/exp (help)                 /exp show (player)                 /exp add (player) [amount]                 /exp take (player) [amount]                 /exp set (player) [amount] | - | View or change player's exp and level. Add 'l' letter at the end of amount value to change exp levels. | No | sunlight.cmd.exp                 sunlight.cmd.exp.show                 sunlight.cmd.exp.show.others                 sunlight.cmd.exp.give                 sunlight.cmd.exp.give.others                 sunlight.cmd.exp.take                 sunlight.cmd.exp.take.others
+/extinguish (player) | - | Extinguish player. | No | sunlight.cmd.extinguishsunlight.cmd.extinguish.others
+/feed (player) | - | Fill the food level. | No | sunlight.cmd.feedsunlight.cmd.feed.others
+/fly (player) (0\|1) | - | Toggle fly state. | No | sunlight.cmd.flysunlight.cmd.fly.others
+/gamemode (player) [0\|1\|2\|3] | /gm, /gms, /gmc, /gma, /gmsp | Change gamemode. | No | sunlight.cmd.gamemodesunlight.cmd.gamemode.otherssunlight.cmd.gamemode.survivalsunlight.cmd.gamemode.creativesunlight.cmd.gamemode.adventuresunlight.cmd.gamemode.spectator
+/give [player] [material] (amount) | - | Give specified item to player. | No | sunlight.cmd.give
+/god (player) (0\|1) | - | Change God Mode (invulnerability). | No | sunlight.cmd.godsunlight.cmd.god.others
+/hat | - | Put item in hand on helmet slot. | Yes | sunlight.cmd.hat
+/heal (player) | - | Fill the health bar. | No | sunlight.cmd.healsunlight.cmd.heal.others
+/ignore (player) | - | Ignore specified player or manage ignore list. | Yes | sunlight.cmd.ignore
+/inventory [player] | - | View player's inventory. | Yes | sunlight.cmd.inventory
+/item [material] (amount) | /i | Get specified item. | Yes | sunlight.cmd.item
+/itemlore [add\|remove] [text\|line] | /relore | Change item lore. | Yes | sunlight.cmd.itemlore
+/itemname [name] | /rename | Change item display name. | Yes | sunlight.cmd.itemname
+/list | - | List of online players. | No | sunlight.cmd.list
+/me [action] | - | Send action in chat. | Yes | sunlight.cmd.me
+/mobkill [ALL\|Type] | - | Kill specified mobs in the world. | Yes | sunlight.cmd.mobkill
+/more | - | Increase amount of item in hand to max value. | Yes | sunlight.cmd.more
+/near | - | List of nearby players in certain radius. | Yes | sunlight.cmd.near
+/nick (player) [name] | - | Change player display name. | No | sunlight.cmd.nicksunlight.cmd.nick.others
+/nophantom (player) (0\|1) | - | Toggle phantom spawn for a player. | No | sunlight.cmd.nophantomsunlight.cmd.nophantom.others
+/playerinfo [player] | /pinfo | Displays info about the player. | No | sunlight.cmd.playerinfo
+/potion [effect] [level] [duration] | - | Adds potion effect to potion in hand. | Yes | sunlight.cmd.potion
+/repair (all) | - | Repair item in hand or all items in inventory. | Yes | sunlight.cmd.repair
+/reply [message] | - | Reply to last private message. | No | sunlight.cmd.reply
+/skull [playerName] | - | Get skull of specified player. | Yes | sunlight.cmd.skull
+/socialspy (player) (0\|1) | - | Toggle private messages spy mode. | No | sunlight.cmd.socialspysunlight.cmd.socialspy.others
+/spawner [type] | - | Change spawner type. | Yes | sunlight.cmd.spawnersunlight.cmd.spawner.[type]
+/spawnmob [type] (amount) | - | Spawn specified mob(s). | Yes | sunlight.cmd.spawnmobsunlight.cmd.spawnmob.[type]
+/speed (player) [0-10] | - | Change player's fly/walk speed. | No | sunlight.cmd.speedsunlight.cmd.speed.others
+/sudo [player] [CHAT\|COMMAND] [message\|command] | - | Force player to execute a command or chat message. | No | sunlight.cmd.sudo
+/suicide | - | Force kill yourself. | Yes | sunlight.cmd.suicide
+/summon [player] | /s | Teleport specified player to you. | Yes | sunlight.cmd.summon
+/system | - | Display system and worlds info. | No | sunlight.cmd.system
+/teleport [player] (target) | - | Teleport to a player, or teleport one player to another. | No | sunlight.cmd.teleportsunlight.cmd.teleport.others
+/tell [player] [message] | - | Send private message to a player. | No | sunlight.cmd.tell
+/thunder (player) | - | Summon lightning at the target block/player. | No | sunlight.cmd.thundersunlight.cmd.thunder.others
+/time/time set (world) [amount] | - | Display or set a time in the world. | No | sunlight.cmd.timesunlight.cmd.time.setsunlight.cmd.time.[time]
+/top (player) | - | Teleport at the highest block of player's current location. | No | sunlight.cmd.topsunlight.cmd.top.others
+/tpaccept (player) | - | Accept teleport request. | Yes | sunlight.cmd.tpaccept
+/tpa [player] | - | Ask for being teleported to a player. | Yes | sunlight.cmd.tpa
+/tpahere [player] | - | Ask player to being teleported to you. | Yes | sunlight.cmd.tpahere
+/tpdeny (player) | - | Decline teleport request. | Yes | sunlight.cmd.tpdeny
+/tppos (player) [x] [y] [z] | - | Teleport to specified coordinates. | No | sunlight.cmd.tppossunlight.cmd.tppos.others
+/tptoggle (player) (0\|1) | - | Toggle player's teleport requests accepting mode. | No | sunlight.cmd.tptogglesunlight.cmd.tptoggle.others
+/unignore [player] | - | Remove player from ignore list. | Yes | sunlight.cmd.unignore
+/vanish (player) (0\|1) | - | Toggle player's vanish mode. | No | sunlight.cmd.vanishsunlight.cmd.vanish.others
+/weather [sun\|storm\|thunder] (world) | - | Change weather in the world. | Yes | sunlight.cmd.weather
+/workbench | - | Open portable workbench. | Yes | sunlight.cmd.workbench
+
 # List of commands
 Command aliases can be changed in the `commands.yml` config file (see above).  
 Permissions for each command you can find on **Permissions** page.  
