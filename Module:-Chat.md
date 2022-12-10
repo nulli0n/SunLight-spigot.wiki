@@ -1,23 +1,63 @@
+# FAQ & Known Issues
+```
+Issue: Players can see my messages even if they're out of range!
+Solution: Negate the sunlight.chat.bypass.channel.distance.speak permission for yourself.
+
+Issue: Players can not use Mentions in chat!
+Solution: Give them sunlight.chat.mention.* permission.
+
+Issue: I gave players 'sunlight.chat.mention.*' permission, but I don't wanna them to mention certain ranks/players!
+Solution: Negate the 'sunlight.chat.mention.[mentionName]' permission for them. Where '[mentionName]' is player or config mention name (under 'Special' section in settings.yml).
+```
+
+# Spy Features
+There are **Spy Features** in the **Chat Module**. You can enable **Spy Mode** in game to see all player's **Chat Messages**; **Private Messages** and **Executed Commands**. Also you can attach a **Spy Logger** to certain players to track their chat activity and log into separate file.
+
+## Spy Logger
+**Spy Logger** allows you to track certain player actions, such as **Chat Messages**; **Commands**; **Private Messages**, and log them into separate file.  
+All **Spy Logger** files are located in `/plugins/SunLight/modules/chat/spy_logs/`. There will be created files for each player and each logger type. Example: `NightExpress_chat.log`.
+
 # Commands
-Command | Description | Player only | Permission(s)
--- | -- | -- | --
-/chatchannel join [channelId] | Join specified channel. | Yes | sunlight.chat.cmd.chatchannel
-/chatchannel leave [channelId] | Leave specified channel. | Yes | sunlight.chat.cmd.chatchannel
-/chatchannel set [channelId] | Set specified channel as main channel. | Yes | sunlight.chat.cmd.chatchannel
+All command aliases can be changed in the `commands.yml`.
+
+**[]** - Optional, **<>** - Required
+* `/chatchannel join [channelId]` - Join specified chat channel.
+* `/chatchannel leave [channelId]` - Leave specified chat channel.
+* `/chatchannel set [channelId]` - Set specified chat channel as main channel.
+* `/spy [help]` - List of 'Spy' commands.
+    * `/spy mode <MODE> [player] [0/1]` - Enable/Disable certain spy mode for a player (if specified).
+    * `/spy logger <add/remove> <MODE> <player>` - Adds/Removes specified Spy Logger for a player.
+* `/tell <player> <message>` - Send a private message to a player.
+* `/reply <message>` - Quick reply to the latest private message.
+* `/me <action>` - Do something in chat.
+* `/clearchat` - Clear the chat (fill it with 100 empty lines).
 
 # Permissions
-    sunlight.chat - Full access to Chat module.
-        sunlight.chat.color - Allows to send colored messages.
-        sunlight.chat.cmd - Access to all Chat module commands.
-            sunlight.chat.cmd.channel.[channelId] - Allows to use channel command alias.
-            sunlight.chat.cmd.chatchannel - Allows to use /chatchannel command.
-        sunlight.chat.channel - Access to all Chat channels.
-            sunlight.chat.channel.hear.[channelId] - Allows to see channel messages.
-            sunlight.chat.channel.speak.[channelId] - Allows to send messages in channel.
-        sunlight.chat.bypass - Bypasses all chat restrictions.
-            sunlight.chat.bypass.channel.distance - Ignore chat channel radius.
-            sunlight.chat.bypass.cooldown.message - Bypass messages cooldown.
-            sunlight.chat.bypass.cooldown.command - Bypass commands cooldown.
-            sunlight.chat.bypass.anticaps - Bypass Anti-Caps system.
-            sunlight.chat.bypass.antispam - Bypass Anti-Spam system.
-            sunlight.chat.bypass.rules - Bypass all chat rules.
+* `sunlight.chat` - Access to all the Chat Module functions.
+    * `sunlight.chat.color` - Allows to use colors in messages and commands.
+    * `sunlight.chat.mention.*` - Allows to mention all players and ranks in chat.
+        * `sunlight.chat.mention.[playerName]` - Allows to mention certain player in chat.
+        * `sunlight.chat.mention.[mentionName]` - Allows to mention certain rank in chat (Configure mentions in chat settings.yml).
+    * `sunlight.chat.command` - Access to all Chat module commands.
+        * `sunlight.chat.command.channel.[channelId]` - Allows to use channel command-shortcut alias (Configurable in channels.yml).
+        * `sunlight.chat.command.chatchannel` - Allows to use **/chatchannel** command.
+        * `sunlight.chat.command.clearchat` - Allows to use **/clearchat** command.
+        * `sunlight.chat.command.me` - Allows to use **/me** command.
+        * `sunlight.chat.command.tell` - Allows to use **/tell** command.
+        * `sunlight.chat.command.reply` - Allows to use **/reply** command.
+        * `sunlight.chat.command.spy` - Allows to use **/spy** command (without sub-commands).
+            * `sunlight.chat.command.spy.mode` - Allows to use **/spy mode** command.
+            * `sunlight.chat.command.spy.mode.others` - Allows to use **/spy mode** command on other players.
+            * `sunlight.chat.command.spy.logger` - Allows to use **/spy logger** command.
+    * `sunlight.chat.channel.hear.[channelId]` - Allows to see messages of certain channel, as well as join it.
+    * `sunlight.chat.channel.speak.[channelId]` - Allows to send messages in certain channel.
+    * `sunlight.chat.bypass` - Bypasses all the Chat Module restrictions.
+        * `sunlight.chat.bypass.mention.cooldown` - Bypasses Mentions cooldowns.
+        * `sunlight.chat.bypass.mention.amount` - Bypasses Mentions amount limit per message.
+        * `sunlight.chat.bypass.channel.distance.hear` - Allows to see all channel messages ignoring the channel radius.
+        * `sunlight.chat.bypass.channel.distance.speak` - Allows other channel members to see your messages ignoring the channel radius.
+        * `sunlight.chat.bypass.cooldown.message` - Bypasses channel messages cooldown.
+        * `sunlight.chat.bypass.cooldown.command` - Bypasses the 'AntiSpam' commands cooldown.
+        * `sunlight.chat.bypass.anticaps` - Bypasses the Anti-Caps auto-moderation feature.
+        * `sunlight.chat.bypass.antispam` - Bypassse the Anti-Spam auto-moderation feature.
+        * `sunlight.chat.bypass.rules` - Bypasses all chat regex rules.
