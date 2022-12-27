@@ -4,9 +4,9 @@ Main config file for all the plugin commands and settings. Here you can add/remo
 # Command Flags
 Some commands has a support for the custom optional flags to provide extra details. Flags can be added anywhere in the command and they do not affect the final command string. But it's more preferable to put them at the end of the command.
 
-The flag syntax is as following: `~flagName{flagValue}`. Where `flagName` is the flag name, `flagValue` is the flag value.  
+The flag syntax is as following: `-flagName:"flagValue"`. Where `flagName` is the flag name, `flagValue` is the flag value.  
 
-Command Example: `/item get diamond 1 ~name{&b&lDiamond!} ~lore{&aA custom diamond|&awith lore and enchants.} ~enchants{fortune:1,unbreaking:5}`
+Command Example: `/item get diamond 1 -name:"&b&lDiamond!" -lore:"&aA custom diamond|&awith lore and enchants." -enchants:"fortune:1,unbreaking:5"`
 
 # OLD List of commands
 This is outdated and not accurate commands list, it will be moved to the section below with the plugin updates.
