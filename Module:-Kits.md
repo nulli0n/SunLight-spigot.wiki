@@ -1,18 +1,34 @@
+# Setup Kits
+Creating and editing your kits is very easy! Simply run `/kits editor` command, and a GUI editor will pop up. There you can select a kit to modify, or create a new one. Every button/option has a description what does it do, and how to use it properly. Good luck!
+
+## Armor & Items Slots
+In case, if you're confused a bit with which slots are for what items, here is a brief image-guide:
+
 # Commands
-Command | Description | Player only | Permission(s)
--- | -- | -- | --
-/kit (kit)/kit [player] [kit] | Get or give specified kit to a plyer. | No | sunlight.kits.cmd.kitsunlight.kits.cmd.kit.others
-/kiteditor | Open kit editor. | Yes | sunlight.kits.cmd.kiteditor
-/kitpreview [kit] | Preview kit content. | Yes | sunlight.kits.cmd.kitpreview
+The main module command name can be changed in the `SunLight/commands.yml`. By default it's `kits`.
+
+**[]** - Optional, **<>** - Required
+
+* `/kits [help]` - List of all module commands.
+* `/kits editor` - Open Kits Editor GUI.
+* `/kits get <kit>` - Get specified kit.
+* `/kits give <kit> <player>` - Give specified kit to a player.
+* `/kits list` - Open Kits GUI.
+* `/kits preview <kit>` - Preview specified Kit in GUI.
 
 # Permissions
-
-    sunlight.kits - Full access to Kits module.
-        sunlight.kits.cmd - Access to all Kits commands.
-            sunlight.kits.cmd.kit - Access to /kit command.
-            sunlight.kits.cmd.kit.others - Access to /kit command on other players.
-            sunlight.kits.cmd.kiteditor - Access to /kiteditor command.
-            sunlight.kits.cmd.kitpreview - Access to /kitpreview command.
-        sunlight.kits.bypass - Bypass kit restrictions.
-            sunlight.kits.bypass.cost.money - Bypass kit money cost.
-            sunlight.kits.bypass.cooldown - Bypass kit cooldowns.
+`sunlight.kits.*` - Full access to the Kits module.
+    `sunlight.kits.kit.*` - Access to all the kits.
+        `sunlight.kits.[kitId]` - Access to certain kit only.
+    `sunlight.kits.command` - Access to all the module commands.
+        `sunlight.kits.command.kits` - Access to the **/kits** command (without sub-commands).
+        `sunlight.kits.command.kits.editor` - Access to the **/kits editor** command.
+        `sunlight.kits.command.kits.preview` - Access to the **/kits preview** command.
+        `sunlight.kits.command.kits.preview.others` - Access to the **/kits preview** command on other players.
+        `sunlight.kits.command.kits.get` - Access to the **/kits get** command.
+        `sunlight.kits.command.kits.give` - Access to the **/kits give** command.
+        `sunlight.kits.command.kits.list` - Access to the **/kits list** command.
+        `sunlight.kits.command.kits.list.others.` - Access to the **/kits list** command on other players.
+    `sunlight.kits.bypass` - Bypasses all the module restrictions.
+        `sunlight.kits.bypass.cost.money` - Bypasses kit money cost requirements.
+        `sunlight.kits.bypass.cooldown` - Bypasses kit cooldowns.
