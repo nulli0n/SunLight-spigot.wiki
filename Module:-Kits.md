@@ -21,8 +21,8 @@ The main module command name can be changed in the `SunLight/commands.yml`. By d
 * `/kits editor` - Open Kits Editor GUI.
 * `/kits get <kit>` - Get specified kit.
 * `/kits give <kit> <player>` - Give specified kit to a player.
-* `/kits list` - Open Kits GUI.
-* `/kits preview <kit>` - Preview specified Kit in GUI.
+* `/kits list [player]` - Open Kits GUI.
+* `/kits preview <kit> [player]` - Preview specified Kit in GUI.
 
 # Permissions
 * `sunlight.kits.*` - Full access to the Kits module.
