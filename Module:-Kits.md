@@ -6,6 +6,12 @@ In case, if you're confused a bit with which slots are for what items, here is a
 ![](https://iili.io/Hc6pf8Q.png)
 ![](https://iili.io/Hc6pKcx.png)
 
+# Bound Items to Player
+When enabling this feature, all kit items will be bound to the player, who used/received a kit (no matter how). Items, that are bound to a player, can not be picked up / used / clicked in chests by other players. This might be useful if you want to prevent items share from donor kits.
+
+# Compatibility & Issues
+* For the **Money Cost** feature to work, you must have **Vault** with **Economy** plugin installed.
+
 # Commands
 The main module command name can be changed in the `SunLight/commands.yml`. By default it's `kits`.
 
