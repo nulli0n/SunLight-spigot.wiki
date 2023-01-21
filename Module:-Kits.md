@@ -3,6 +3,8 @@ Creating and editing your kits is very easy! Simply run `/kits editor` command, 
 
 ## Armor & Items Slots
 In case, if you're confused a bit with which slots are for what items, here is a brief image-guide:
+![](https://iili.io/Hc6pf8Q.png)
+![](https://iili.io/Hc6pKcx.png)
 
 # Commands
 The main module command name can be changed in the `SunLight/commands.yml`. By default it's `kits`.
