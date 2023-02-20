@@ -48,7 +48,15 @@ Permissions for the plugin commands.
 * `sunlight.command.item.take` - Access to the main `/item take` command.
 </details>
 
-## Teleport
+## Mob
+<details><summary>Expand</summary>
+
+* `sunlight.command.mob` - Access to the main `/mob` command (without sub-commands).
+* `sunlight.command.mob.spawn` - Access to the main `/mob spawn` command.
+* `sunlight.command.mob.kill` - Access to the main `/mob kill` command.
+</details>
+
+## Telep1ort
 <details><summary>Expand</summary>
 
 * `sunlight.command.teleport` - Access to the main `/teleport` command (without sub-commands).
