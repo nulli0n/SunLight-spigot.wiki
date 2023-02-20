@@ -8,7 +8,7 @@ Also, you can create a shortcut for each sub-command in that config.
 * `/homes list [player]` - Open Homes List GUI.
 * `/homes delete <home>` - Delete specified home.
 * `/homes set [name]` - Create home at your location. If no name specified, `default` will be used.
-* `/homes teleport [name]` - Teleport to a specified home. If no name specified, `default` will be used.
+* `/homes teleport [name]` - Teleport to a specified home. If no name specified, `default` home will be used.
 * `/homes visit <player> [home]` - Visit public player's home or a home you have invite to. If no name specified, `default` will be used.
 
 Admin commands:
