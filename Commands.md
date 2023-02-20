@@ -139,6 +139,21 @@ A set of commands to create and edit item stacks.
 * `/item take <player> <material> [amount] (flags)` - Takes the item with the specified material and amount from the specified player's inventory. Allowed flags: `name`, `lore`, `enchants`.
 </details>
 
+## Mob
+<details><summary>Expand</summary>
+A set of commands for entity management.
+
+**List of flags:**
+* `name` - Sets the display name for spawned mob.
+* `world` - Sets the world to run command in.
+* `force` - Includes to kill tamed, invulnerable and villager mobs.
+
+**List of sub-commands:**
+* `/mob [help]` - Display all item sub-commands.
+* `/mob kill <entity_type> [radius] (flags)` - Kills all mobs in specified radius. Allowed flags: `world`, `force`.
+* `/mob spawn <entity_type> [amount] (flags)` - Spawns specified amount (or 1) of mobs on a block you're looking. Allowed flags: `name`.
+</details>
+
 ## Teleport
 <details><summary>Expand</summary>
 A set of various teleport commands.
