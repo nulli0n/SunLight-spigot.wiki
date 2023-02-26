@@ -17,8 +17,8 @@ Admin commands:
 * `/homesadmin delete <player> <name>` - Removes a home of specified player. When using asterisk `*`, all player homes will be removed.
 
 # Permissions
-* `sunlight.homes` - Full access to Homes module.
-    * `sunlight.homes.command` - Access to all Homes commands.
+* `sunlight.homes.*` - Full access to Homes module.
+    * `sunlight.homes.command.*` - Access to all Homes commands.
         * `sunlight.homes.command.homes` - Access to **/homes** command (without sub-commands).
             * `sunlight.homes.command.homes.list` - Access to **/homes list** command.
             * `sunlight.homes.command.homes.list.others` - Access to **/homes list** command of other players.
