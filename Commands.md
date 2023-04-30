@@ -1,7 +1,9 @@
-# Commands.yml
-Main config file for all the plugin commands and settings. Here you can add/remove/edit command aliases, disable certain commands, edit command settings, create custom command shortcuts, command cooldowns and other thins.
+# ⚙ Commands Config
+**SunLight** has a dedicated config file to manage command settings, called `commands.yml` and located in the root of `SunLight` folder.
 
-# Command Flags
+There you can edit command aliases (add or remove them), disable certain commands completely, unregister conflicting commands and adjust settings of certain commands. It has comments for each configuration section that explains for what each setting is, and how to use it properly.
+
+# ⛳ Command Flags
 Some commands has a support for the custom optional flags to provide extra details. Flags can be added anywhere in the command and they do not affect the final command string. But it's more preferable to put them at the end of the command.
 
 Flag syntax is as following: `-flag value`. Where `flag` is the flag name, `value` is the flag value.  
@@ -17,11 +19,15 @@ A list of flags, that are used pretty often in multiple commands.
 * `-on`: Enables certain user function instead of toggling.
 * `-off`: Disables certain user function instead of toggling.
 
-# List of commands
+# 📄 List of commands
 Command aliases can be changed in the `commands.yml` config file (see above).  
-Permissions for each command you can find on **Permissions** page.  
+Permissions for each command you can find on **[Permissions](https://github.com/nulli0n/SunLight-spigot/wiki/Permissions)** page.  
 
 **[]** - Optional, **<>** - Required
+
+<blockquote>
+<b>Note:</b> This page lists only <b>base</b> plugin commands, that are not bound to any SunLight module. For a list of certain module commands, please navigate to the Module Page.
+</blockquote>
 
 ## Base
 * `/anvil [player] [-s]` - Open virtual anvil [to player].
