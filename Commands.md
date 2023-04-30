@@ -22,6 +22,7 @@ A list of flags, that are used pretty often in multiple commands.
 # 📄 List of commands
 Command aliases can be changed in the `commands.yml` config file (see above).  
 Permissions for each command you can find on **[Permissions](https://github.com/nulli0n/SunLight-spigot/wiki/Permissions)** page.  
+Almost every command supports **offline players**!
 
 **[]** - Optional, **<>** - Required
 
