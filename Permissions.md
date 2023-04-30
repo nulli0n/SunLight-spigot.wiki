@@ -1,8 +1,3 @@
-# OLD Permissions
-    sunlight.bypass: Global bypass permission.
-        sunlight.bypass.command: Global command bypass permission.
-            sunlight.bypass.command.cooldown: Bypass commands cooldown.
-
 # Command Permissions
 * `sunlight.command.anvil` - Access to the **/anvil** command.
     * `sunlight.command.anvil.others` - Access to the **/anvil** command on other players.
