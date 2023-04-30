@@ -7,7 +7,7 @@ There you can edit command **aliases** (add or remove them), create custom **sho
 Some commands has optional **flags** that allows you to provide extra details. Flags can be added anywhere in the command and they do not affect the final command text. But it's recommended to put them at end of the command.
 
 Flag Syntax: `-flag value`. Where `flag` is the flag name, `value` is the flag value.  
-Command Example: `/item get diamond 1 -name &b&lDiamond! -lore &aA custom diamond|&awith lore and enchants. -ench fortune:1 unbreaking:5`
+Command Example: `/item get diamond 1 -name &b&lDiamond!`
 
 **Common Flags:**
 
