@@ -1,12 +1,12 @@
 # ⚙ Commands Config
-**SunLight** has a dedicated config file to manage command settings, called `commands.yml` and located in the root of `SunLight` folder.
+**SunLight** has a dedicated config file to manage command settings called `commands.yml` and located in the root of `SunLight` folder.
 
-There you can edit command aliases (add or remove them), disable certain commands completely, unregister conflicting commands and adjust settings of certain commands. It has comments for each configuration section that explains for what each setting is, and how to use it properly.
+There you can edit command **aliases** (add or remove them), create custom **shortcuts**, **disable** certain commands completely, unregister conflicting commands and adjust settings of certain commands. It has comments for each configuration section that explains for what each setting is, and how to use it properly.
 
 # ⛳ Command Flags
-Some commands has a support for the custom optional flags to provide extra details. Flags can be added anywhere in the command and they do not affect the final command string. But it's more preferable to put them at the end of the command.
+Some commands has optional **flags** that allows you to provide extra details. Flags can be added anywhere in the command and they do not affect the final command text. But it's recommended to put them at end of the command.
 
-Flag syntax is as following: `-flag value`. Where `flag` is the flag name, `value` is the flag value.  
+Flag Syntax: `-flag value`. Where `flag` is the flag name, `value` is the flag value.  
 Command Example: `/item get diamond 1 -name &b&lDiamond! -lore &aA custom diamond|&awith lore and enchants. -ench fortune:1 unbreaking:5`
 
 **Common Flags:**
