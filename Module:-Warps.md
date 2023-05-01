@@ -11,10 +11,10 @@ Also, you can create a shortcut for each sub-command in that config.
 * `/warps teleport <warp> [player]` - Teleport to a specified warp.
 
 # Permissions
-* `sunlight.warps.*` - Full access to Homes module.
+* `sunlight.warps.*` - Full access to Warps module.
     * `sunlight.warps.warp.*` - Access to all warps.
         * `sunlight.warps.warp.[warpId]` - Access to specified warp.
-    * `sunlight.warps.command.*` - Access to all Homes commands.
+    * `sunlight.warps.command.*` - Access to all Warps commands.
         * `sunlight.warps.command.warps` - Access to **/warps** command (without sub-commands).
             * `sunlight.warps.command.warps.list` - Access to **/warps list** command.
             * `sunlight.warps.command.warps.list.others` - Access to **/warps list** command on other players.
