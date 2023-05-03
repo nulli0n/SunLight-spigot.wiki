@@ -13,6 +13,8 @@
     * `sunlight.command.deathback.bypass.worlds` - Bypasses disabled worlds.
 * `sunlight.command.disposal` - Access to the **/disposal** command.
     * `sunlight.command.disposal.others` - Access to the **/disposal** command on other players.
+* `sunlight.command.dimension` - Access to the **/dimension** command.
+    * `sunlight.command.dimension.others` - Access to the **/dimension** command on other players.
 * `sunlight.command.enchant` - Access to the **/enchant** command.
     * `sunlight.command.enchant.others` - Access to the **/enchant** command on other players.
 * `sunlight.command.enchanting` - Access to the **/enchanting** command.
