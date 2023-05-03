@@ -1,23 +1,25 @@
 # Commands
-Command | Description | Player only | Permission(s)
--- | -- | -- | --
-/worldmanager create [world] | Create a new world. | Yes | sunlight.worlds.cmd.worldmanager.create
-/worldmanager delete [world] | Delete created world. | No | sunlight.worlds.cmd.worldmanager.delete
-/worldmanager load [world] | Load specified world. | No | sunlight.worlds.cmd.worldmanager.load
-/worldmanager unload [world] | Unload specified world. | No | sunlight.worlds.cmd.worldmanager.unload
-/worldmanager editor | Open world editor. | Yes | sunlight.worlds.cmd.worldmanager.editor
-/goto [world] | Teleport to specified world. | Yes | sunlight.worlds.cmd.goto
-/move [player] [world] | Teleport player to specified world. | No | sunlight.worlds.cmd.move
+The main module command name can be changed in the `SunLight/commands.yml`. By default it's `worlds` or `worldmanager`.  
+Also, you can create a shortcut for each sub-command in that config.
+
+**[]** - Optional, **<>** - Required
+
+* `/worlds [help]` - List of all module commands.
+* `/worlds editor` - Open Worlds Editor GUI.
+* `/worlds create <name>` - Create a new world config.
+* `/worlds delete <name> [-f]` - Delete specified world config. **-f** flag will also delete world's folder.
+* `/worlds load <name>` - Load world to the server.
+* `/worlds unload <name>` - Unload world from the server.
 
 # Permissions
-
-    sunlight.worlds - Full access to Worlds module.
-        sunlight.worlds.cmd - Access to all Worlds commands.
-            sunlight.worlds.cmd.goto - Access to /goto command.
-            sunlight.worlds.cmd.move - Access to /move command.
-            sunlight.worlds.cmd.worldmanager.create - Access to /worldmanager create command.
-            sunlight.worlds.cmd.worldmanager.delete - Access to /worldmanager delete command.
-            sunlight.worlds.cmd.worldmanager.load - Access to /worldmanager load command.
-            sunlight.worlds.cmd.worldmanager.unload - Access to /worldmanager unload command.
-            sunlight.worlds.cmd.worldmanager.editor - Access to /worldmanager editor command.
-        sunlight.worlds.bypass.commands - Bypass Worlds command blocker.
+* `sunlight.worlds` - Full access to the Worlds module.
+    * `sunlight.worlds.command.*` - Access to all Worlds module commands.
+        * `sunlight.worlds.command.worlds` - Access to the main **/worlds** command (without sub-commands).
+            * `sunlight.worlds.command.worlds.create` - Access to the **/worlds create** sub-command.
+            * `sunlight.worlds.command.worlds.delete` - Access to the **/worlds delete** sub-command.
+            * `sunlight.worlds.command.worlds.load` - Access to the **/worlds load** sub-command.
+            * `sunlight.worlds.command.worlds.unload` - Access to the **/worlds unload** sub-command.
+            * `sunlight.worlds.command.worlds.editor` - Access to the **/worlds editor** sub-command.
+    * `sunlight.worlds.bypass.*` - Bypasses all Worlds module restrictions.
+        * `sunlight.worlds.bypass.commands` - Bypass command restrictions.
+        * `sunlight.worlds.bypass.fly` - Bypass fly restrictions.
