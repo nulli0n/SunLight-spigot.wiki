@@ -12,7 +12,7 @@ Also, you can create a shortcut for each sub-command in that config.
 * `/worlds unload <name>` - Unload world from the server.
 
 # Permissions
-* `sunlight.worlds` - Full access to the Worlds module.
+* `sunlight.worlds.*` - Full access to the Worlds module.
     * `sunlight.worlds.command.*` - Access to all Worlds module commands.
         * `sunlight.worlds.command.worlds` - Access to the main **/worlds** command (without sub-commands).
             * `sunlight.worlds.command.worlds.create` - Access to the **/worlds create** sub-command.
