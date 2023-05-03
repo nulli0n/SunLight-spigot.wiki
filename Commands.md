@@ -37,6 +37,7 @@ Almost every command supports **offline players**!
 * `/condense` - Condense inventory items into their material blocks.
 * `/deathback [player] [-s]` - Teleport [player] to death location.
 * `/disposal [player] [-s]` - Open disposal GUI [for player].
+* `/dimension <world> [player] [-s]` - Teleport [player] to a world.
 * `/enchant <slot> <enchantment> <level> [player] [-s]` - Enchant item in specified armor slot with specified enchantment [for player].
 * `/enchanting [player] [-s]` - Open virtual enchanting table [for player].
 * `/exp <action> <amount> [player] [-l] [-s]` - Manage [player's] exp points. **-l** flag will change whole levels instead of xp.
