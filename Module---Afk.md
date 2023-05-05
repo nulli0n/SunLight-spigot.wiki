@@ -1,11 +1,9 @@
 # Commands
-Command | Aliases | Description | Player only | Permission(s)
--- | -- | -- | -- | --
-/afk | - | Force enter/leave afk mode. | Yes | sunlight.afk.cmd.afk
+
+* `/afk [player] [-on] [-off] [-s]` - Toggle [player's] AFK mode.
 
 # Permissions
-    sunlight.afk: Global afk module permission
-        sunlight.afk.cmd: Global afk module command permission.
-            sunlight.afk.cmd.afk - Access to /afk command.
-        sunlight.afk.bypass: Global afk module bypass permission.
-            sunlight.afk.bypass.kick - Bypass from being kicked for afk mode.
+* `sunlight.afk.*` - Access to all AFK module functions.
+    * `sunlight.afk.command.*` Access to all AFK module commands.
+        * `sunlight.afk.command.afk` - Access to the **/afk** command.
+        * `sunlight.afk.command.afk.others` - Access to the **/afk** command on other players.
