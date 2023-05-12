@@ -2,7 +2,7 @@
 * `%sunlight_afk_state%` - Returns whether or not player is in AFK mode.
 * `%sunlight_afk_idle_time%` - Returns amount of seconds of player's idleness.
 * `%sunlight_afk_idle_time_formatted%` - Returns formatted player's idle time.
-* `%sunlight_since%` - Returns amount of time passed since player enters AFK mode.
+* `%sunlight_afk_since%` - Returns amount of time passed since player enters AFK mode.
 * `%sunlight_homes_limit%` - Returns max. amount of player homes.
 * `%sunlight_homes_amount%` - Returns current amount of player homes.
 * `%sunlight_homes_respawn_home%` - Returns home name that set as respawn point.
