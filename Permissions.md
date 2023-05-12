@@ -24,6 +24,7 @@
 * `sunlight.command.extinguish` - Access to the **/extinguish** command.
     * `sunlight.command.extinguish.others` - Access to the **/extinguish** command on other players.
 * `sunlight.command.equip` - Access to the **/equip** command.
+    * `sunlight.command.equip.[slot]` - Access to the **/equip** command for specified slot. Where [slot] is [EquipmentSlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/EquipmentSlot.html) in lower case.
 * `sunlight.command.feed` - Access to the **/feed** command.
     * `sunlight.command.feed.others` - Access to the **/feed** command on other players.
 * `sunlight.command.fire` - Access to the **/fire** command.
