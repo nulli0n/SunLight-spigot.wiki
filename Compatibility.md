@@ -3,6 +3,7 @@
 * **Recommended:** Spigot, Paper
 * **Compatible:** Spigot, Paper, Purpur, Pufferfish
 * **Not Supported:** MultiPaper, Folia
+
 All other softwares are untested and not guaranteed for the plugin work. Use it at your own risk. No support will be given.
 
 <blockquote>
