@@ -27,7 +27,7 @@ The main module command name can be changed in the `SunLight/commands.yml`. By d
 # Permissions
 * `sunlight.kits.*` - Full access to the Kits module.
     * `sunlight.kits.kit.*` - Access to all the kits.
-        * `sunlight.kits.[kitId]` - Access to certain kit only.
+        * `sunlight.kits.kit.[kitId]` - Access to certain kit only.
     * `sunlight.kits.command.*` - Access to all the module commands.
         * `sunlight.kits.command.kits` - Access to the **/kits** command (without sub-commands).
         * `sunlight.kits.command.kits.editor` - Access to the **/kits editor** command.
