@@ -23,6 +23,8 @@
 * `%sunlight_warps_is_available_<warpId>%` - Returns whether or not warp is available for player.
 * `%sunlight_warps_can_afford_<warpId>%` - Returns whether or not player can afford warp visit.
 * `%sunlight_warps_has_permission%` - Returns whether or not player have permission for warp visit.
+* `%sunlight_world_name_localized_YourWorld%` - Returns localized world name of **YourWorld**. World names are stored in the /NexEngine/lang config.
+* `%sunlight_world_name_localized%` - Returns localized player's world name. World names are stored in the /NexEngine/lang config.
 * `%sunlight_god_state%` - Returns whether or not player have God Mode enabled.
 * `%sunlight_foodgod_state%` - Returns whether or not player have Food God enabled.
 * `%sunlight_teleport_requests_state%` - Returns whether or not player have Teleport Requests enabled.
