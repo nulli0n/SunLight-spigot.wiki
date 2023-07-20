@@ -5,6 +5,9 @@
 
 # Bypass Permissions
 * `sunlight.bypass.command.cooldown` - Bypasses all command cooldowns from **commands.yml**.
+* `sunlight.bypass.ignore.pm` - Bypasses disabled PMs if you're ignored by a player.
+* `sunlight.bypass.ignore.teleports` - Bypasses disabled teleport requests if you're ignored by a player.
+* `sunlight.bypass.teleport.requests.disabled` - Bypasses disabled player's teleport requests.
 
 # Command Permissions
 * `sunlight.command.anvil` - Access to the **/anvil** command.
@@ -132,6 +135,7 @@
 * `sunlight.command.item.potion` - Access to the **/item potion** command.
 * `sunlight.command.item.spawn` - Access to the **/item spawn** command.
 * `sunlight.command.item.take` - Access to the **/item take** command.
+* `sunlight.command.item.unbreakable` - Access to the **/item unbreakable** command.
 
 ## Mob
 * `sunlight.command.mob` - Access to the main **/mob** command (without sub-commands).
