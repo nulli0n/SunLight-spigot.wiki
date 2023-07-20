@@ -1,3 +1,11 @@
+# Plugin Permissions
+* `sunlight.*` - Access to all plugin functions (including modules).
+    * `sunlight.command.*` - Access to all plugin basic (non-module) commands.
+    * `sunlight.bypass.*` - Bypasses all plugin basic (non-module) restrictions.
+
+# Bypass Permissions
+* `sunlight.bypass.command.cooldown` - Bypasses all command cooldowns from **commands.yml**.
+
 # Command Permissions
 * `sunlight.command.anvil` - Access to the **/anvil** command.
     * `sunlight.command.anvil.others` - Access to the **/anvil** command on other players.
