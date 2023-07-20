@@ -1,5 +1,6 @@
 
 * `%sunlight_afk_state%` - Returns whether or not player is in AFK mode.
+* `%sunlight_afk_mode%` - Returns custom text depending on player's AFK state.
 * `%sunlight_afk_idle_time%` - Returns amount of seconds of player's idleness.
 * `%sunlight_afk_idle_time_formatted%` - Returns formatted player's idle time.
 * `%sunlight_afk_since%` - Returns amount of time passed since player enters AFK mode.
