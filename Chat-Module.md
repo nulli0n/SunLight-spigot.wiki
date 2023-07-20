@@ -29,6 +29,7 @@ All command aliases can be changed in the `commands.yml`.
     * `/spy logger <add/remove> <MODE> <player>` - Adds/Removes specified Spy Logger for a player.
 * `/tell <player> <message>` - Send a private message to a player.
 * `/reply <message>` - Quick reply to the latest private message.
+* `/togglepm [player] [-on] [-off] [-s]` - Disable incoming PMs from all players.
 * `/me <action>` - Do something in chat.
 * `/clearchat` - Clear the chat (fill it with 100 empty lines).
 
@@ -45,6 +46,8 @@ All command aliases can be changed in the `commands.yml`.
         * `sunlight.chat.command.me` - Allows to use **/me** command.
         * `sunlight.chat.command.tell` - Allows to use **/tell** command.
         * `sunlight.chat.command.reply` - Allows to use **/reply** command.
+        * `sunlight.chat.command.togglepm` - Allows to use **/togglepm** command.
+        * `sunlight.chat.command.togglepm.others` - Allows to use **/togglepm** command on other players.
         * `sunlight.chat.command.spy` - Allows to use **/spy** command (without sub-commands).
             * `sunlight.chat.command.spy.mode` - Allows to use **/spy mode** command.
             * `sunlight.chat.command.spy.mode.others` - Allows to use **/spy mode** command on other players.
@@ -52,6 +55,7 @@ All command aliases can be changed in the `commands.yml`.
     * `sunlight.chat.channel.hear.[channelId]` - Allows to see messages of certain channel, as well as join it.
     * `sunlight.chat.channel.speak.[channelId]` - Allows to send messages in certain channel.
     * `sunlight.chat.bypass` - Bypasses all the Chat Module restrictions.
+        * `sunlight.chat.bypass.pm.disabled` - Bypasses disabled player's Private Messages.
         * `sunlight.chat.bypass.mention.cooldown` - Bypasses Mentions cooldowns.
         * `sunlight.chat.bypass.mention.amount` - Bypasses Mentions amount limit per message.
         * `sunlight.chat.bypass.channel.distance.hear` - Allows to see all channel messages ignoring the channel radius.
