@@ -125,6 +125,7 @@ A set of commands to create and edit item stacks.
 * `/item spawn <material> <amount> [world] [x] [y] [z] [-name] [-lore] [-ench]` - Spawns an item with the specified material and amount at the specified location (or on the block you're looking at, if no location is specified).
 * `/item take <player> <material> [amount] [-name] [-lore] [-ench]` - Takes the item with the specified material and amount from the specified player's inventory.
 * `/item damage <amount>` - Damage item for specified amount.
+* `/item unbreakable` - Sets item (un)breakable.
 * `/item potion <effect> <amplifier> <duration>` - Add effect(s) to potion.
 
 ## Mob
