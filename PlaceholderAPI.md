@@ -33,5 +33,5 @@
 * `%sunlight_chairs_state%` - Returns whether or nor player have Chairs enabled.
 * `%sunlight_chestsort_state%` - Returns whether or not player have Chest Sort enabled.
 * `%sunlight_nick%` - Returns custom player nick.
-* `%sunlight_command_is_on_cooldown_<name>%` - Returns whether or not command is on cooldown.
-* `%sunlight_command_cooldown_<name>%` - Returns amount of time left for command cooldown expiration.
+* `%sunlight_command_is_on_cooldown_<id>%` - Returns whether or not command is on cooldown. Where `<id>` is cooldown section name from `commands.yml`.
+* `%sunlight_command_cooldown_<id>%` - Returns amount of time left for command cooldown expiration. Where `<id>` is cooldown section name from `commands.yml`.
