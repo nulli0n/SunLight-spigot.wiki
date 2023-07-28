@@ -40,6 +40,7 @@ Almost every command supports **offline players**!
 * `/dimension <world> [player] [-s]` - Teleport [player] to a world.
 * `/enchant <slot> <enchantment> <level> [player] [-s]` - Enchant item in specified armor slot with specified enchantment [for player].
 * `/enchanting [player] [-s]` - Open virtual enchanting table [for player].
+* `/enchantmentseed [player] [-s]` - Update [player's] enchantment seed.
 * `/exp <action> <amount> [player] [-l] [-s]` - Manage [player's] exp points. **-l** flag will change whole levels instead of xp.
 * `/extinguish [player] [-s]` - Extinguish [player].
 * `/equip <slot>` - Equip hand item in specified armor slot.
@@ -50,7 +51,10 @@ Almost every command supports **offline players**!
 * `/foodgod [player] [-on] [-off] [-s]` - Toggle Food God [for player]. Locks player's food level.
 * `/gamemode <mode> [player] [-s]` - Change [player's] gamemode.
 * `/god [player] [-on] [-off] [-s]` - Toggle [player's] God Mode.
+* `/grindstone [player] [-s]` - Open virtual grindstone [for player].
 * `/heal [player] [-eff] [-s]` - Restore [player's] health. **-eff** flag will remove all active potion effects.
+* `/health <action> <amount> [player] [-s]` - Manage [player's] health level.
+* `/loom [player] [-s]` - Open virtual loom [for player].
 * `/near` - Show a list of nearest players.
 * `/nophantom [player] [-on] [-off] [-s]` - Toggle [player's] Anti-Phantom.
 * `/nomobtarget [player] [-on] [-off] [-s]` - Toggle [player's] Anti-MobTarget.
