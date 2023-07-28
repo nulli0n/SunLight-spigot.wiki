@@ -9,6 +9,8 @@ Also, you can create a shortcut for each sub-command in that config.
 * `/warps delete <warp>` - Delete specified warp.
 * `/warps create <warp>` - Create warp at your location.
 * `/warps teleport <warp> [player]` - Teleport to a specified warp.
+* `/warps resetcooldown <warp> [player] [-s]` - Reset [player's] warp cooldown.
+* `/warps setcooldown <warp> <amount> [player] [-s]` - Set [player's] warp cooldown.
 
 # Permissions
 * `sunlight.warps.*` - Full access to Warps module.
@@ -24,6 +26,8 @@ Also, you can create a shortcut for each sub-command in that config.
             * `sunlight.warps.command.warps.create.others` - Access to **/warps create** command on other's warps (relocate them).
             * `sunlight.warps.command.warps.teleport` - Access to **/warps telport** command.
             * `sunlight.warps.command.warps.teleport.others` - Access to **/warps telport** command on other players.
+            * `sunlight.warps.command.warps.resetcooldown` - Access to the **/warps resetcooldown** command.
+            * `sunlight.warps.command.warps.setcooldown` - Access to the **/warps setcooldown** command.
     * `sunlight.warps.editor.*` - Access to all Warps Editor features.
         * `sunlight.warps.editor.others` - Allows to edit other's warps.
         * `sunlight.warps.editor.visit.cost` - Access to **Visit Cost** feature in editor.
