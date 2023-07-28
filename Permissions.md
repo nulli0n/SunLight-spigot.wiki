@@ -30,6 +30,8 @@
     * `sunlight.command.enchant.others` - Access to the **/enchant** command on other players.
 * `sunlight.command.enchanting` - Access to the **/enchanting** command.
     * `sunlight.command.enchanting.others` - Access to the **/enchanting** command on other players.
+* `sunlight.command.enchantmentseed` - Access to the **/enchantmentseed** command.
+    * `sunlight.command.enchantmentseed.others` - Access to the **/enchantmentseed** command on other players.
 * `sunlight.command.exp` - Access to the **/exp** command.
     * `sunlight.command.exp.others` - Access to the **/exp** command on other players.
 * `sunlight.command.extinguish` - Access to the **/extinguish** command.
@@ -55,10 +57,16 @@
 * `sunlight.command.god` - Access to the **/god** command.
     * `sunlight.command.god.others` - Access to the **/god** command on other players.
     * `sunlight.command.god.bypass.worlds` - Allows to use God Mode in disabledw worlds.
+* `sunlight.command.grindstone` - Access to the **/grindstone** command.
+    * `sunlight.command.grindstone.others` - Access to the **/grindstone** command on other players.
 * `sunlight.command.heal` - Access to the **/heal** command.
     * `sunlight.command.heal.others` - Access to the **/heal** command on other players.
+* `sunlight.command.health` - Access to the **/health** command.
+    * `sunlight.command.health.others` - Access to the **/health** command on other players.
 * `sunlight.command.ignore` - Access to the **/ignore** command (with all sub-commands).
     * `sunlight.command.ignore.others` - Access to the **/ignore** command on other players.
+* `sunlight.command.loom` - Access to the **/loom** command.
+    * `sunlight.command.loom.others` - Access to the **/loom** command on other players.
 * `sunlight.command.near` - Access to the **/near** command.
 * `sunlight.command.nophantom` - Access to the **/nophantom** command.
     * `sunlight.command.nophantom.others` - Access to the **/nophantom** command on other players.
