@@ -62,6 +62,8 @@
 * `sunlight.command.near` - Access to the **/near** command.
 * `sunlight.command.nophantom` - Access to the **/nophantom** command.
     * `sunlight.command.nophantom.others` - Access to the **/nophantom** command on other players.
+* `sunlight.command.nomobtarget` - Access to the **/nomobtarget** command.
+    * `sunlight.command.nomobtarget.others` - Access to the **/nomobtarget** command on other players.
 * `sunlight.command.playerinfo` - Access to the **/playerinfo** command.
 * `sunlight.command.playerlist` - Access to the **/playerlist** command.
 * `sunlight.command.skull` - Access to the **/skull** command.
