@@ -53,6 +53,7 @@ Almost every command supports **offline players**!
 * `/heal [player] [-eff] [-s]` - Restore [player's] health. **-eff** flag will remove all active potion effects.
 * `/near` - Show a list of nearest players.
 * `/nophantom [player] [-on] [-off] [-s]` - Toggle [player's] Anti-Phantom.
+* `/nomobtarget [player] [-on] [-off] [-s]` - Toggle [player's] Anti-MobTarget.
 * `/playerinfo [player]` - Display player info.
 * `/playerlist` - Display a list of online players.
 * `/skull [player]` - Get [player's] head.
