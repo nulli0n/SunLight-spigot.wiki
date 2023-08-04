@@ -48,10 +48,10 @@ All command aliases can be changed in the `commands.yml`.
         * `sunlight.chat.command.reply` - Allows to use **/reply** command.
         * `sunlight.chat.command.togglepm` - Allows to use **/togglepm** command.
         * `sunlight.chat.command.togglepm.others` - Allows to use **/togglepm** command on other players.
-        * `sunlight.chat.command.spy` - Allows to use **/spy** command (without sub-commands).
-            * `sunlight.chat.command.spy.mode` - Allows to use **/spy mode** command.
-            * `sunlight.chat.command.spy.mode.others` - Allows to use **/spy mode** command on other players.
-            * `sunlight.chat.command.spy.logger` - Allows to use **/spy logger** command.
+        * `sunlight.chat.command.chatspy` - Allows to use **/chatspy** command (without sub-commands).
+            * `sunlight.chat.command.chatspy.mode` - Allows to use **/chatpy mode** command.
+            * `sunlight.chat.command.chatspy.mode.others` - Allows to use **/chatspy mode** command on other players.
+            * `sunlight.chat.command.chatspy.logger` - Allows to use **/chatspy logger** command.
     * `sunlight.chat.channel.hear.[channelId]` - Allows to see messages of certain channel, as well as join it.
     * `sunlight.chat.channel.speak.[channelId]` - Allows to send messages in certain channel.
     * `sunlight.chat.bypass` - Bypasses all the Chat Module restrictions.
