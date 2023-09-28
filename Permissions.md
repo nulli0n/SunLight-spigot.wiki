@@ -44,6 +44,8 @@
     * `sunlight.command.fire.others` - Access to the **/fire** command on other players.
 * `sunlight.command.fly` - Access to the **/fly** command.
     * `sunlight.command.fly.others` - Access to the **/fly** command on other players.
+* `sunlight.command.flyspeed` - Access to the **/flyspeed** command.
+    * `sunlight.command.flyspeed.others` - Access to the **/flyspeed** command on other players.
 * `sunlight.command.food` - Access to the **/food** command.
     * `sunlight.command.food.others` - Access to the **/food** command on other players.
 * `sunlight.command.foodgod` - Access to the **/foodgod** command.
