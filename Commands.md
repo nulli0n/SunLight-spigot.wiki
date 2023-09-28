@@ -47,6 +47,7 @@ Almost every command supports **offline players**!
 * `/feed [player] [-sat] [-s]` - Fill [player's] food level. **-sat** flag will also restore saturation level.
 * `/fire <action> <amount> [player] [-s]` - Manage [player's] fire ticks.
 * `/fly [player] [-on] [-off] [-s]` - Toggle [player's] fly state.
+* `/flyspeed <0-10> [player] [-fly] [-s]` - Change [player's] fly speed.
 * `/food <action> <amount> [player] [-s]` - Manage [player's] food level.
 * `/foodgod [player] [-on] [-off] [-s]` - Toggle Food God [for player]. Locks player's food level.
 * `/gamemode <mode> [player] [-s]` - Change [player's] gamemode.
@@ -63,7 +64,7 @@ Almost every command supports **offline players**!
 * `/skull [player]` - Get [player's] head.
 * `/smite [player] [-s]` - Smite [player] with lightning.
 * `/spawner <type>` - Change spawner's type.
-* `/speed <0-10> [player] [-fly] [-s]` - Change [player's] walk speed. **-fly** flag will change flying speed instead.
+* `/speed <0-10> [player] [-s]` - Change [player's] walk speed.
 * `/sudo <command> <player> [-c]` - Force player to execute a command or a chat message. **-c** flag will force player to write in chat.
 * `/suicide` - Reset your health level.
 * `/vanish [player] [-on] [-off] [-s]` - Toggle [player's] Vanish Mode.
@@ -104,10 +105,11 @@ Almost every command supports **offline players**!
 ## Item
 A set of commands to create and edit item stacks.
 
-**List of flags:**
+**List of command flags:**
 * `name` - Sets the name for the item.
 * `lore` - Sets the lore for the item. Use `|` to break the line.
 * `ench` - Sets the enchantments for the item. Syntax: `enchant:level enchant2:level etc`, Example: `sharpness:1 knockback:2`
+* `model` - Sets the model data for the item.
 
 **List of sub-commands:**
 * `/item [help]` - Display all item sub-commands.
@@ -118,8 +120,8 @@ A set of commands to create and edit item stacks.
     * `/item flag add <ItemFlag>` - Adds the specified [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) to the item in hand.
     * `/item flag remove <ItemFlag>` - Removes the specified [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) from the item in hand.
     * `/item flag clear` - Removes all the [ItemFlags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) from the item in hand.
-* `/item get <material> [amount] [-name] [-lore] [-ench]` - Get an item with the specified material and amount to your inventory.
-* `/item give <player> <material> [amount] [-name] [-lore] [-ench]` - Gives an item with the specified material and amount to the specified player.
+* `/item get <material> [amount] [-name] [-lore] [-ench] [-model]` - Get an item with the specified material and amount to your inventory.
+* `/item give <player> <material> [amount] [-name] [-lore] [-ench] [-model]` - Gives an item with the specified material and amount to the specified player.
 * `/item lore` - A set of commands to manage item lore.
     * `/item lore [help]` - Display all lore sub-commands.
     * `/item lore add <text> [-pos <line>]` - Adds text to item's lore. **-pos** flag will define insert position.
@@ -127,8 +129,8 @@ A set of commands to create and edit item stacks.
     * `/item lore clear` - Removes all lores from the item in hand.
 * `/item model <model data>` - Sets the **CustomModelData** value for the item in hand.
 * `/item name <custom name>` - Sets the display name for the item in hand.
-* `/item spawn <material> <amount> [world] [x] [y] [z] [-name] [-lore] [-ench]` - Spawns an item with the specified material and amount at the specified location (or on the block you're looking at, if no location is specified).
-* `/item take <player> <material> [amount] [-name] [-lore] [-ench]` - Takes the item with the specified material and amount from the specified player's inventory.
+* `/item spawn <material> <amount> [world] [x] [y] [z] [-name] [-lore] [-ench] [-model]` - Spawns an item with the specified material and amount at the specified location (or on the block you're looking at, if no location is specified).
+* `/item take <player> <material> [amount] [-name] [-lore] [-ench] [-model]` - Takes the item with the specified material and amount from the specified player's inventory.
 * `/item damage <amount>` - Damage item for specified amount.
 * `/item unbreakable` - Sets item (un)breakable.
 * `/item potion <effect> <amplifier> <duration>` - Add effect(s) to potion.
