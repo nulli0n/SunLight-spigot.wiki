@@ -100,6 +100,7 @@
 * `sunlight.command.nick.change` - Access to the **/nick change** sub-command.
 * `sunlight.command.nick.clear` - Access to the **/nick clear** sub-command.
     * `sunlight.command.nick.clear.others` - Access to the **/nick clear** command on other players.
+* `sunlight.command.nick.colors` - Allows to use colors in **/nick set** and **/nick change** commands.
 * `sunlight.command.nick.bypass.length` - Bypasses length restrictions for the **/nick change** command.
 * `sunlight.command.nick.bypass.words` - Bypasses banned words for the **/nick change** command.
 
