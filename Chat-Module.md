@@ -46,6 +46,7 @@ All command aliases can be changed in the `commands.yml`.
         * `sunlight.chat.command.clearchat` - Allows to use **/clearchat** command.
         * `sunlight.chat.command.me` - Allows to use **/me** command.
         * `sunlight.chat.command.mentions` - Allows to use **/mentions** command.
+        * `sunlight.chat.command.mentions.others` - Allows to use **/mentions** command on other players.
         * `sunlight.chat.command.tell` - Allows to use **/tell** command.
         * `sunlight.chat.command.reply` - Allows to use **/reply** command.
         * `sunlight.chat.command.togglepm` - Allows to use **/togglepm** command.
