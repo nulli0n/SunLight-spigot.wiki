@@ -31,6 +31,7 @@ All command aliases can be changed in the `commands.yml`.
 * `/reply <message>` - Quick reply to the latest private message.
 * `/togglepm [player] [-on] [-off] [-s]` - Disable incoming PMs from all players.
 * `/me <action>` - Do something in chat.
+* `/mentions [player] [-on] [-off] [-s]` - Disable your mentions in chat.
 * `/clearchat` - Clear the chat (fill it with 100 empty lines).
 
 # Permissions
@@ -44,6 +45,7 @@ All command aliases can be changed in the `commands.yml`.
         * `sunlight.chat.command.chatchannel` - Allows to use **/chatchannel** command.
         * `sunlight.chat.command.clearchat` - Allows to use **/clearchat** command.
         * `sunlight.chat.command.me` - Allows to use **/me** command.
+        * `sunlight.chat.command.mentions` - Allows to use **/mentions** command.
         * `sunlight.chat.command.tell` - Allows to use **/tell** command.
         * `sunlight.chat.command.reply` - Allows to use **/reply** command.
         * `sunlight.chat.command.togglepm` - Allows to use **/togglepm** command.
