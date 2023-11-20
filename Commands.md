@@ -137,7 +137,8 @@ A set of commands to create and edit item stacks.
 
 ## Mob
 * `/mob [help]` - Display all mob sub-commands.
-* `/mob kill <type> [-r <radius>] [-w <world>] [-force]` - Kills specified mobs. **-r** flag will set radius. **-force** flag will kill also tamed mobs, invulnerable mobs, and villagers.
+* `/mob kill <type> [-r <radius>] [-w <world>] [-lim <limit>]` - Removes specified mobs [in specified world]. **-r** flag will set radius. **-lim** flag sets limit of removed mobs.
+* `/mob clear <radius> [-w <world>]` - Removes all mobs in specified radius [in specified world].
 * `/mob spawn <type> [amount] [-name]` - Spawns specified amount (or 1) of mobs on a block you're looking. **-name** flag will set custom name to spawned mob.
 
 ## Teleport
