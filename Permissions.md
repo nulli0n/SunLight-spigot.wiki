@@ -154,6 +154,7 @@
 * `sunlight.command.mob` - Access to the main **/mob** command (without sub-commands).
 * `sunlight.command.mob.spawn` - Access to the **/mob spawn** command.
 * `sunlight.command.mob.kill` - Access to the **/mob kill** command.
+* `sunlight.command.mob.clear` - Access to the **/mob clear** command.
 
 ## Teleport
 * `sunlight.command.teleport` - Access to the main **/teleport** command (without sub-commands).
