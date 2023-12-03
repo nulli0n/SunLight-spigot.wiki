@@ -9,7 +9,7 @@
 * `%sunlight_homes_respawn_home%` - Returns home name that set as respawn point.
 * `%sunlight_homes_default_home%` - Returns home name that set as default home.
 * `%sunlight_homes_can_set%` - Returns whether or not player can set home at their current location.
-* `%sunlight_kits_in_on_cooldown_<kitId>%` - Returns whether or not specified kit is on cooldown.
+* `%sunlight_kits_is_on_cooldown_<kitId>%` - Returns whether or not specified kit is on cooldown.
 * `%sunlight_kits_cooldown_raw_<kitId>%` - Returns timestamp for kit cooldown expiration.
 * `%sunlight_kits_cooldown_<kitId>%` - Returns amount of time left for kit cooldown expiration.
 * `%sunlight_kits_is_available_<kitId>%` - Returns whether or not kit is available for player.
