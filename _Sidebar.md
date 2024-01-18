@@ -32,5 +32,5 @@
 <h2>📚 Other</h2>
 <ul>
 <li>🧰 <a href="https://github.com/nulli0n/SunLight-spigot/wiki/Developer-API">Developer API</a></li>
-<li>📗 <a href="https://github.com/nulli0n/SunLight-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
+<!--<li>📗 <a href="https://github.com/nulli0n/SunLight-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>-->
 </ul>
