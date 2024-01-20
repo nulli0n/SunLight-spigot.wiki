@@ -1,4 +1,4 @@
-# FAQ & Known Issues
+# Known Issues
 ```
 Issue: Players can see my messages even if they're out of range!
 Solution: Negate the sunlight.chat.bypass.channel.distance.speak permission for yourself.
@@ -9,6 +9,10 @@ Solution: Give them sunlight.chat.mention.* permission.
 Issue: I gave players 'sunlight.chat.mention.*' permission, but I don't wanna them to mention certain ranks/players!
 Solution: Negate the 'sunlight.chat.mention.[mentionName]' permission for them. Where '[mentionName]' is player or config mention name (under 'Special' section in settings.yml).
 ```
+
+# FAQ
+### How to disable channels feature?
+Pretty simple: Leave only one channel in the `channels.yml` config (delete all others). Then make sure it has `Default: true`, `Radius: -1`, and `Message_Prefix: ''`. Now your chat will act like default game chat.
 
 # Spy Features
 There are **Spy Features** in the **Chat Module**. You can enable **Spy Mode** in game to see all player's **Chat Messages**; **Private Messages** and **Executed Commands**. Also you can attach a **Spy Logger** to certain players to track their chat activity and log into separate file.
