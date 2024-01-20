@@ -1,4 +1,4 @@
-# Known Issues
+# 🛠 Known Issues
 ```
 Issue: Players can see my messages even if they're out of range!
 Solution: Negate the sunlight.chat.bypass.channel.distance.speak permission for yourself.
@@ -10,18 +10,18 @@ Issue: I gave players 'sunlight.chat.mention.*' permission, but I don't wanna th
 Solution: Negate the 'sunlight.chat.mention.[mentionName]' permission for them. Where '[mentionName]' is player or config mention name (under 'Special' section in settings.yml).
 ```
 
-# FAQ
+# 📓 FAQ
 ### How to disable channels feature?
 Pretty simple: Leave only one channel in the `channels.yml` config (delete all others). Then make sure it has `Default: true`, `Radius: -1`, and `Message_Prefix: ''`. Now your chat will act like default game chat.
 
-# Spy Features
+# 👁 Spy Features
 There are **Spy Features** in the **Chat Module**. You can enable **Spy Mode** in game to see all player's **Chat Messages**; **Private Messages** and **Executed Commands**. Also you can attach a **Spy Logger** to certain players to track their chat activity and log into separate file.
 
 ## Spy Logger
 **Spy Logger** allows you to track certain player actions, such as **Chat Messages**; **Commands**; **Private Messages**, and log them into separate file.  
 All **Spy Logger** files are located in `/plugins/SunLight/modules/chat/spy_logs/`. There will be created files for each player and each logger type. Example: `NightExpress_chat.log`.
 
-# Commands
+# ⌨ Commands
 All command aliases can be changed in the `commands.yml`.
 
 **[]** - Optional, **<>** - Required
@@ -38,7 +38,7 @@ All command aliases can be changed in the `commands.yml`.
 * `/mentions [player] [-on] [-off] [-s]` - Disable your mentions in chat.
 * `/clearchat` - Clear the chat (fill it with 100 empty lines).
 
-# Permissions
+# ⛔ Permissions
 * `sunlight.chat` - Access to all the Chat Module functions.
     * `sunlight.chat.color` - Allows to use colors in messages and commands.
     * `sunlight.chat.mention.*` - Allows to mention all players and ranks in chat.
